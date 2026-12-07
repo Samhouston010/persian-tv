@@ -2343,6 +2343,15 @@ def main():
         iran_file.append(extinf); iran_file.append(_AF_NORMAL); iran_file.append(stream); iran_file.append("")
     with open("ایران/ایران.m3u", "w", encoding="utf-8") as f:
         f.write("\n".join(iran_file))
+    # owner 2026-12-07: VOA Learning English's video archive (English in a Minute, News Words, English @ the
+    # Movies, Everyday Grammar TV). VOA was defunded in April 2025 and the site is frozen, so this is a static
+    # file in this repo (voa_vod.m3u) instead of a crawler that would re-fetch 576 dead-still pages every build.
+    if os.path.exists("voa_vod.m3u"):
+        voa = extract(open("voa_vod.m3u", encoding="utf-8").read(), "📚 VOA VOD")
+        for extinf, stream in voa:
+            out.append(extinf); out.append(stream); out.append("")
+        total += len(voa)
+        print(f"VOA Learning English VOD: {len(voa)} videos", flush=True)
     out = _apply_group_moves(out)
     with open("playlist.m3u", "w", encoding="utf-8") as f:
         f.write("\n".join(out))
