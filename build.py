@@ -2347,7 +2347,7 @@ def main():
     # Movies, Everyday Grammar TV). VOA was defunded in April 2025 and the site is frozen, so this is a static
     # file in this repo (voa_vod.m3u) instead of a crawler that would re-fetch 576 dead-still pages every build.
     if os.path.exists("voa_vod.m3u"):
-        voa = extract(open("voa_vod.m3u", encoding="utf-8").read(), "📚 VOA VOD")
+        voa = list(extract(open("voa_vod.m3u", encoding="utf-8").read(), "📚 VOA VOD"))
         for extinf, stream in voa:
             out.append(extinf); out.append(stream); out.append("")
         total += len(voa)
