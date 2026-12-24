@@ -784,7 +784,7 @@ def _shallow_alive(url):
         req = urllib.request.Request(url, headers=HEADERS)
         with urllib.request.urlopen(req, timeout=10) as r:
             body = r.read(2048).decode("utf-8", errors="ignore")
-        return body.startswith("#EXTM3U") and "#EXT-X-ENDLIST" not in body
+        return (body.startswith("#EXTM3U") and "#EXT-X-ENDLIST" not in body) or "<MPD" in body
     except Exception:
         return False
 
@@ -1151,7 +1151,7 @@ def _dech(name, path, epg_id, logo):
 # 2026-12-24 owner («EPG اگه دارن فعال کن»): ids of epgshare01 UK1 / DE1, checked by hand against the real files.
 # ITVBe / MTV Music / MTV Hits / Sky Cinema Action / Sony Movies / Disney Junior are not in those guides -- left without.
 UK_EPG = ["https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz", "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz"]
-UK_EPG_ID = {'ITV1': 'ITV1.HD.uk', 'ITV2': 'ITV2.HD.uk', 'ITV3': 'ITV3.HD.uk', 'ITV4': 'ITV4.HD.uk', 'BBC One': 'BBC.One.Lon.HD.uk', 'BBC Two': 'BBC.Two.HD.uk', 'BBC News': 'BBC.NEWS.HD.uk', 'Channel 4': 'Channel.4.HD.uk', 'Channel 5': 'Channel.5.HD.uk', 'E4': 'E4.HD.uk', 'Gold': 'U.and.GOLD.HD.uk', 'Dave': 'U.and.Dave.HD.uk', 'Alibi': 'U.and.alibi.HD.uk', 'Eden': 'U.and.Eden.uk', 'CNN International': 'CNN.HD.uk', 'Euronews': 'Euronews.uk', 'Discovery Channel': 'Discovery.HD.uk', 'Discovery Science': 'Disc.Science.uk', 'Animal Planet': 'Animal.Planet.uk', 'TLC': 'TLC.HD.uk', 'DMAX': 'DMAX.uk', 'Food Network': 'Food.Network.uk', 'Comedy Central': 'ComedyCentral.uk', 'Cartoon Network': 'Cartoon.Net.HD.uk', 'Boomerang': 'Boomerang.HD.uk', 'Cartoonito': 'Cartoonito.uk', 'Nickelodeon': 'NickelodeonHD.uk', 'Nicktoons': 'Nicktoons.uk', 'Sky Kids': 'Sky.Kids.HD.uk'}
+UK_EPG_ID = {'ITV1': 'ITV1.HD.uk', 'ITV2': 'ITV2.HD.uk', 'ITV3': 'ITV3.HD.uk', 'ITV4': 'ITV4.HD.uk', 'BBC One': 'BBC.One.Lon.HD.uk', 'BBC Two': 'BBC.Two.HD.uk', 'BBC News': 'BBC.NEWS.HD.uk', 'Channel 4': 'Channel.4.HD.uk', 'Channel 5': 'Channel.5.HD.uk', 'E4': 'E4.HD.uk', 'Film4': 'Film4.HD.uk', 'More4': 'More4.HD.uk', '4seven': '4seven.uk', 'Gold': 'U.and.GOLD.HD.uk', 'Dave': 'U.and.Dave.HD.uk', 'Alibi': 'U.and.alibi.HD.uk', 'Eden': 'U.and.Eden.uk', 'CNN International': 'CNN.HD.uk', 'Euronews': 'Euronews.uk', 'Discovery Channel': 'Discovery.HD.uk', 'Discovery Science': 'Disc.Science.uk', 'Animal Planet': 'Animal.Planet.uk', 'TLC': 'TLC.HD.uk', 'DMAX': 'DMAX.uk', 'Food Network': 'Food.Network.uk', 'Comedy Central': 'ComedyCentral.uk', 'Cartoon Network': 'Cartoon.Net.HD.uk', 'Boomerang': 'Boomerang.HD.uk', 'Cartoonito': 'Cartoonito.uk', 'Nickelodeon': 'NickelodeonHD.uk', 'Nicktoons': 'Nicktoons.uk', 'Sky Kids': 'Sky.Kids.HD.uk'}
 
 # 2026-12-24 owner («تمام شبکه‌ها در یه فولدر به نام انگلیس»): every UK channel of the 85.237.89.70 restream
 # (no DRM, each one tested with a real segment). Unofficial host: _alive drops whatever stops answering on each build
@@ -1165,9 +1165,12 @@ UK_CHANNELS = [
     _ukch("BBC One", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png", "http://85.237.89.70:9590/uk-s/BBC-One-HD/index.m3u8"),
     _ukch("BBC Two", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-two-uk.png", "http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8"),
     _ukch("BBC News", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png", "http://85.237.89.70:9590/uk-s/BBC-News/index.m3u8"),
-    _ukch("Channel 4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-4-uk.png", "http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8"),
+    _ukch("Channel 4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-4-uk.png", "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(c4)/manifest.mpd"),
     _ukch("Channel 5", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-5-uk.png", "http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8"),
-    _ukch("E4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/e-4-uk.png", "http://85.237.89.70:9590/uk-s/E4/index.m3u8"),
+    _ukch("E4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/e-4-uk.png", "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(e4)/manifest.mpd"),
+    _ukch("Film4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/film-4-uk.png", "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest.mpd"),
+    _ukch("More4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/4-more-uk.png", "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest.mpd"),
+    _ukch("4seven", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/4-seven-uk.png", "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(4s)/manifest.mpd"),
     _ukch("Gold", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/gold-uk.png", "http://85.237.89.70:9590/uk-s/Gold/index.m3u8"),
     _ukch("Dave", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/dave-uk.png", "http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8"),
     _ukch("Alibi", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/alibi-uk.png", "http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8"),
@@ -1192,6 +1195,24 @@ UK_CHANNELS = [
     _ukch("Nicktoons", "", "http://85.237.89.70:9590/uk-s/Nicktoons/index.m3u8"),
     _ukch("Sky Kids", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-kids-uk.png", "http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8"),
 ]
+
+# 2026-12-24 owner («نسخهٔ زیرنویس‌دار پایدار»): Channel 4 family straight from Channel 4's own CDN -- 1080p,
+# English WebVTT subtitle track, CENC with a static ClearKey (same keys on GitHub since 2025-06; KIDs checked
+# against each init segment's tenc box). Opens from MX/US, not geo-blocked.
+UK_DRM = {
+    "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(c4)/manifest.mpd": "0000000000000000000000000063340a:5ce85f1aa5771900b952f0ba58857d7a",
+    "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(e4)/manifest.mpd": "0000000000000000000000000065340a:88a5d26b2dc54896693dea815df7c592",
+    "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest.mpd": "0000000000000000000000000066340a:627bcdc9e9556a74b05c5d311d8d2a61",
+    "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest.mpd": "000000000000000000000000006d340a:efee11d60dd6a2afb6865fc141e1c4a0",
+    "https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(4s)/manifest.mpd": "0000000000000000000000000034730a:19bfb83e0e0f40f6eef4eccedbfa7bb8",
+}
+
+def _uk_props(stream):
+    if stream not in UK_DRM:
+        return _AF_NORMAL
+    return "\n".join(["#KODIPROP:inputstream.adaptive.manifest_type=mpd",
+                      "#KODIPROP:inputstream.adaptive.license_type=clearkey",
+                      "#KODIPROP:inputstream.adaptive.license_key=" + UK_DRM[stream]])
 
 # 2026-12-24 owner: the same host's German folder (de-s/), every channel tested with a real segment.
 DE_CHANNELS = [
@@ -2282,7 +2303,7 @@ def main():
     print(f"News: {len(news)} channels", flush=True)
     uk = _alive(UK_CHANNELS, "UK")
     for extinf, stream in uk:
-        out.append(extinf); out.append(_AF_NORMAL); out.append(stream); out.append("")
+        out.append(extinf); out.append(_uk_props(stream)); out.append(stream); out.append("")
     total += len(uk)
     print(f"UK: {len(uk)} channels", flush=True)
     de = _alive(DE_CHANNELS, "DE")
