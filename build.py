@@ -1142,7 +1142,16 @@ CRIME_CHANNELS = [
 
 
 def _ukch(name, logo, stream):
-    return ('#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="%s",%s' % (logo, name), stream)
+    return ('#EXTINF:-1 tvg-id="%s" group-title="\U0001f1ec\U0001f1e7 انگلیس" tvg-logo="%s",%s' % (UK_EPG_ID.get(name, ""), logo, name), stream)
+
+def _dech(name, path, epg_id, logo):
+    return ('#EXTINF:-1 tvg-id="%s" group-title="\U0001f1e9\U0001f1ea آلمان" tvg-logo="%s",%s' % (epg_id, logo, name),
+            "http://85.237.89.70:9590/de-s/%s/index.m3u8" % path)
+
+# 2026-12-24 owner («EPG اگه دارن فعال کن»): ids of epgshare01 UK1 / DE1, checked by hand against the real files.
+# ITVBe / MTV Music / MTV Hits / Sky Cinema Action / Sony Movies / Disney Junior are not in those guides -- left without.
+UK_EPG = ["https://epgshare01.online/epgshare01/epg_ripper_UK1.xml.gz", "https://epgshare01.online/epgshare01/epg_ripper_DE1.xml.gz"]
+UK_EPG_ID = {'ITV1': 'ITV1.HD.uk', 'ITV2': 'ITV2.HD.uk', 'ITV3': 'ITV3.HD.uk', 'ITV4': 'ITV4.HD.uk', 'BBC One': 'BBC.One.Lon.HD.uk', 'BBC Two': 'BBC.Two.HD.uk', 'BBC News': 'BBC.NEWS.HD.uk', 'Channel 4': 'Channel.4.HD.uk', 'Channel 5': 'Channel.5.HD.uk', 'E4': 'E4.HD.uk', 'Gold': 'U.and.GOLD.HD.uk', 'Dave': 'U.and.Dave.HD.uk', 'Alibi': 'U.and.alibi.HD.uk', 'Eden': 'U.and.Eden.uk', 'CNN International': 'CNN.HD.uk', 'Euronews': 'Euronews.uk', 'Discovery Channel': 'Discovery.HD.uk', 'Discovery Science': 'Disc.Science.uk', 'Animal Planet': 'Animal.Planet.uk', 'TLC': 'TLC.HD.uk', 'DMAX': 'DMAX.uk', 'Food Network': 'Food.Network.uk', 'Comedy Central': 'ComedyCentral.uk', 'Cartoon Network': 'Cartoon.Net.HD.uk', 'Boomerang': 'Boomerang.HD.uk', 'Cartoonito': 'Cartoonito.uk', 'Nickelodeon': 'NickelodeonHD.uk', 'Nicktoons': 'Nicktoons.uk', 'Sky Kids': 'Sky.Kids.HD.uk'}
 
 # 2026-12-24 owner («تمام شبکه‌ها در یه فولدر به نام انگلیس»): every UK channel of the 85.237.89.70 restream
 # (no DRM, each one tested with a real segment). Unofficial host: _alive drops whatever stops answering on each build
@@ -1182,6 +1191,32 @@ UK_CHANNELS = [
     _ukch("Nickelodeon", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nickelodeon-uk.png", "http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8"),
     _ukch("Nicktoons", "", "http://85.237.89.70:9590/uk-s/Nicktoons/index.m3u8"),
     _ukch("Sky Kids", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-kids-uk.png", "http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8"),
+]
+
+# 2026-12-24 owner: the same host's German folder (de-s/), every channel tested with a real segment.
+DE_CHANNELS = [
+    _dech("ZDF", "ZDF", "ZDF.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-de.png"),
+    _dech("ZDFinfo", "ZDF-Info", "ZDFinfo.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-info-de.png"),
+    _dech("RTL", "RTL", "RTL.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-de.png"),
+    _dech("RTL Zwei", "RTL-Zwei", "RTLZWEI.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-zwei-de.png"),
+    _dech("Nitro", "RTL-Nitro", "NITRO.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nitro-de.png"),
+    _dech("VOX", "VOX-HD", "VOX.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/vox-de.png"),
+    _dech("ProSieben", "Pro7-HD", "ProSieben.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/pro-sieben-de.png"),
+    _dech("ProSieben Maxx", "Pro7-Maxx", "ProSieben.MAXX.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/pro-sieben-maxx-de.png"),
+    _dech("DMAX", "Dmax-HD", "DMAX.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dmax-de.png"),
+    _dech("History", "History-HD", "The.HISTORY.Channel.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/history-de.png"),
+    _dech("13th Street", "13th-Street-HD", "13th.Street.Universal.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/13th-street-de.png"),
+    _dech("National Geographic", "Nat-Geo-HD", "Nat.Geo.HD.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/national-geographic-de.png"),
+    _dech("Nat Geo Wild", "Nat-Geo-Wild", "NAT.GEO.WILD.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nat-geo-wild-de.png"),
+    _dech("Animal Planet", "Animal-Planet", "Animal.Planet.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/animal-planet-de.png"),
+    _dech("MTV", "MTV-HD", "MTV.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/mtv-de.png"),
+    _dech("Deluxe Music", "Deluxe-Music-HD", "DELUXE.MUSIC.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/deluxe-music-de.png"),
+    _dech("Nickelodeon", "Nickelodeon", "nick.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nickelodeon-de.png"),
+    _dech("Nick Jr.", "Nick-Jr", "Nick.Jr..de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nick-jr-de.png"),
+    _dech("Cartoon Network", "Cartoon-Network", "Cartoon.Network.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/cartoon-network-de.png"),
+    _dech("Cartoonito", "Cartoonito", "Cartoonito.de", ""),
+    _dech("Disney Channel", "Disney-Channel", "Disney.Channel.de", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/disney-channel-de.png"),
+    _dech("Disney Junior", "Disney-Junior", "", ""),
 ]
 
 NEWS_CHANNELS = [
@@ -1816,6 +1851,21 @@ def fetch_au():
             for (name, logo, stream, tid), alive in zip(AU_CHANNELS, ok) if alive]
 
 
+def uk_de_epg_tree():
+    """Only the UK/DE channels we list, out of epgshare01 UK1 + DE1 (several MB each)."""
+    ids = set(UK_EPG_ID.values()) | {re.search(r'tvg-id="([^"]*)"', x).group(1) for x, _ in DE_CHANNELS} - {""}
+    root = ET.Element("tv")
+    for url in UK_EPG:
+        try:
+            tree = ET.fromstring(gzip.decompress(fetch(url)).decode("utf-8", errors="ignore"))
+        except Exception as e:
+            print(f"UK/DE EPG failed {url}: {e}", flush=True); continue
+        for el in tree:
+            if el.get("id" if el.tag == "channel" else "channel") in ids:
+                root.append(el)
+    return root
+
+
 def au_epg_tree(ids):
     """Only the guide of the Australian channels we list (the full AU guide is several MB)."""
     root = ET.Element("tv")
@@ -2148,7 +2198,7 @@ def main():
     print("Aparat VOD: disabled", flush=True)
     arte, arte_epg = [], None  # ponytail: temporarily disabled by user request 2026-07-11
     print("ARTE VOD: disabled", flush=True)
-    build_epg(extra_trees=[telewebion_epg_tree(), au_epg_tree({c[3] for c in AU_CHANNELS})])
+    build_epg(extra_trees=[telewebion_epg_tree(), au_epg_tree({c[3] for c in AU_CHANNELS}), uk_de_epg_tree()])
     cat_by_id, logo_by_id = load_iptvorg_meta()
     logo_by_id.update(MANUAL_LOGO_OVERRIDES)
     print(f"iptv-org meta: {len(cat_by_id)} channels, {len(logo_by_id)} logos", flush=True)
@@ -2235,6 +2285,11 @@ def main():
         out.append(extinf); out.append(_AF_NORMAL); out.append(stream); out.append("")
     total += len(uk)
     print(f"UK: {len(uk)} channels", flush=True)
+    de = _alive(DE_CHANNELS, "DE")
+    for extinf, stream in de:
+        out.append(extinf); out.append(_AF_NORMAL); out.append(stream); out.append("")
+    total += len(de)
+    print(f"DE: {len(de)} channels", flush=True)
     # 2026-10-01: crime / prison / court TV group (same list the owner's own server serves). Not liveness-filtered here:
     # the Samsung/Roku (jmp2.uk) links answer differently to GitHub's runner IPs than to real devices.
     for _n, _lg, _u in CRIME_CHANNELS:
