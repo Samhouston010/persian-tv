@@ -4185,15 +4185,6 @@ https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
 
-#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://i.imgur.com/V055t5e.png",Al Masirah Mubasher (شبکه‌ی حوثی‌ها)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
-
 #EXTINF:-1 group-title="📰 خبر" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/lebanon/al-manar-lb.png",Al Manar (شبکه‌ی حزب‌الله)
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -4518,7 +4509,7 @@ https://jmp2.uk/stvp-US3700004Y0
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://jmp2.uk/stvp-US1700030R0
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png",ITV1
+#EXTINF:-1 tvg-id="ITV1.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png",ITV1
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4527,7 +4518,7 @@ https://jmp2.uk/stvp-US1700030R0
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-2-uk.png",ITV2
+#EXTINF:-1 tvg-id="ITV2.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-2-uk.png",ITV2
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4536,7 +4527,7 @@ http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-3-uk.png",ITV3
+#EXTINF:-1 tvg-id="ITV3.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-3-uk.png",ITV3
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4545,7 +4536,7 @@ http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-4-uk.png",ITV4
+#EXTINF:-1 tvg-id="ITV4.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-4-uk.png",ITV4
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4554,7 +4545,7 @@ http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-be-uk.png",ITVBe
+#EXTINF:-1 tvg-id="" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-be-uk.png",ITVBe
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4563,7 +4554,7 @@ http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png",BBC One
+#EXTINF:-1 tvg-id="BBC.One.Lon.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png",BBC One
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4572,7 +4563,7 @@ http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/BBC-One-HD/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-two-uk.png",BBC Two
+#EXTINF:-1 tvg-id="BBC.Two.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-two-uk.png",BBC Two
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4581,7 +4572,7 @@ http://85.237.89.70:9590/uk-s/BBC-One-HD/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png",BBC News
+#EXTINF:-1 tvg-id="BBC.NEWS.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png",BBC News
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4590,7 +4581,7 @@ http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/BBC-News/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-4-uk.png",Channel 4
+#EXTINF:-1 tvg-id="Channel.4.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-4-uk.png",Channel 4
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4599,7 +4590,7 @@ http://85.237.89.70:9590/uk-s/BBC-News/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-5-uk.png",Channel 5
+#EXTINF:-1 tvg-id="Channel.5.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-5-uk.png",Channel 5
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4608,7 +4599,7 @@ http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/e-4-uk.png",E4
+#EXTINF:-1 tvg-id="E4.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/e-4-uk.png",E4
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4617,7 +4608,7 @@ http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/E4/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/gold-uk.png",Gold
+#EXTINF:-1 tvg-id="U.and.GOLD.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/gold-uk.png",Gold
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4626,7 +4617,7 @@ http://85.237.89.70:9590/uk-s/E4/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Gold/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/dave-uk.png",Dave
+#EXTINF:-1 tvg-id="U.and.Dave.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/dave-uk.png",Dave
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4635,7 +4626,7 @@ http://85.237.89.70:9590/uk-s/Gold/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/alibi-uk.png",Alibi
+#EXTINF:-1 tvg-id="U.and.alibi.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/alibi-uk.png",Alibi
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4644,7 +4635,7 @@ http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/eden-uk.png",Eden
+#EXTINF:-1 tvg-id="U.and.Eden.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/eden-uk.png",Eden
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4653,7 +4644,7 @@ http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cnn-international-int.png",CNN International
+#EXTINF:-1 tvg-id="CNN.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cnn-international-int.png",CNN International
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4662,7 +4653,7 @@ http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/CNN/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="",Euronews
+#EXTINF:-1 tvg-id="Euronews.uk" group-title="🇬🇧 انگلیس" tvg-logo="",Euronews
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4671,7 +4662,7 @@ http://85.237.89.70:9590/uk-s/CNN/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Euronews/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-action-uk.png",Sky Cinema Action
+#EXTINF:-1 tvg-id="" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-action-uk.png",Sky Cinema Action
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4680,7 +4671,7 @@ http://85.237.89.70:9590/uk-s/Euronews/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Sky-Cinema-Action/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="",Sony Movies
+#EXTINF:-1 tvg-id="" group-title="🇬🇧 انگلیس" tvg-logo="",Sony Movies
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4689,7 +4680,7 @@ http://85.237.89.70:9590/uk-s/Sky-Cinema-Action/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Sony-Movies/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-channel-uk.png",Discovery Channel
+#EXTINF:-1 tvg-id="Discovery.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-channel-uk.png",Discovery Channel
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4698,7 +4689,7 @@ http://85.237.89.70:9590/uk-s/Sony-Movies/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-science-uk.png",Discovery Science
+#EXTINF:-1 tvg-id="Disc.Science.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-science-uk.png",Discovery Science
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4707,7 +4698,7 @@ http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/animal-planet-uk.png",Animal Planet
+#EXTINF:-1 tvg-id="Animal.Planet.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/animal-planet-uk.png",Animal Planet
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4716,7 +4707,7 @@ http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tlc-uk.png",TLC
+#EXTINF:-1 tvg-id="TLC.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tlc-uk.png",TLC
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4725,7 +4716,7 @@ http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/TLC/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/dmax-uk.png",DMAX
+#EXTINF:-1 tvg-id="DMAX.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/dmax-uk.png",DMAX
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4734,7 +4725,7 @@ http://85.237.89.70:9590/uk-s/TLC/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/food-network-uk.png",Food Network
+#EXTINF:-1 tvg-id="Food.Network.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/food-network-uk.png",Food Network
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4743,7 +4734,7 @@ http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/comedy-central-uk.png",Comedy Central
+#EXTINF:-1 tvg-id="ComedyCentral.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/comedy-central-uk.png",Comedy Central
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4752,7 +4743,7 @@ http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/mtv-music-uk.png",MTV Music
+#EXTINF:-1 tvg-id="" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/mtv-music-uk.png",MTV Music
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4761,7 +4752,7 @@ http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/mtv-hits-uk.png",MTV Hits
+#EXTINF:-1 tvg-id="" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/mtv-hits-uk.png",MTV Hits
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4770,7 +4761,7 @@ http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/MTV-Hits/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/cartoon-network-uk.png",Cartoon Network
+#EXTINF:-1 tvg-id="Cartoon.Net.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/cartoon-network-uk.png",Cartoon Network
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4779,7 +4770,7 @@ http://85.237.89.70:9590/uk-s/MTV-Hits/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/boomerang-uk.png",Boomerang
+#EXTINF:-1 tvg-id="Boomerang.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/boomerang-uk.png",Boomerang
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4788,7 +4779,7 @@ http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/cartoonito-uk.png",Cartoonito
+#EXTINF:-1 tvg-id="Cartoonito.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/cartoonito-uk.png",Cartoonito
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4797,7 +4788,7 @@ http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nickelodeon-uk.png",Nickelodeon
+#EXTINF:-1 tvg-id="NickelodeonHD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nickelodeon-uk.png",Nickelodeon
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4806,7 +4797,7 @@ http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="",Nicktoons
+#EXTINF:-1 tvg-id="Nicktoons.uk" group-title="🇬🇧 انگلیس" tvg-logo="",Nicktoons
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4815,7 +4806,7 @@ http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Nicktoons/index.m3u8
 
-#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-kids-uk.png",Sky Kids
+#EXTINF:-1 tvg-id="Sky.Kids.HD.uk" group-title="🇬🇧 انگلیس" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-kids-uk.png",Sky Kids
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
@@ -4823,6 +4814,204 @@ http://85.237.89.70:9590/uk-s/Nicktoons/index.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ZDF.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-de.png",ZDF
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/ZDF/index.m3u8
+
+#EXTINF:-1 tvg-id="ZDFinfo.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/zdf-info-de.png",ZDFinfo
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/ZDF-Info/index.m3u8
+
+#EXTINF:-1 tvg-id="RTL.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-de.png",RTL
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/RTL/index.m3u8
+
+#EXTINF:-1 tvg-id="RTLZWEI.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/rtl-zwei-de.png",RTL Zwei
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/RTL-Zwei/index.m3u8
+
+#EXTINF:-1 tvg-id="NITRO.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nitro-de.png",Nitro
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/RTL-Nitro/index.m3u8
+
+#EXTINF:-1 tvg-id="VOX.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/vox-de.png",VOX
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/VOX-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ProSieben.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/pro-sieben-de.png",ProSieben
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/Pro7-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="ProSieben.MAXX.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/pro-sieben-maxx-de.png",ProSieben Maxx
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/Pro7-Maxx/index.m3u8
+
+#EXTINF:-1 tvg-id="DMAX.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/dmax-de.png",DMAX
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/Dmax-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="The.HISTORY.Channel.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/history-de.png",History
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/History-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="13th.Street.Universal.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/13th-street-de.png",13th Street
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/13th-Street-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="Nat.Geo.HD.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/national-geographic-de.png",National Geographic
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/Nat-Geo-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="NAT.GEO.WILD.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nat-geo-wild-de.png",Nat Geo Wild
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/Nat-Geo-Wild/index.m3u8
+
+#EXTINF:-1 tvg-id="Animal.Planet.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/animal-planet-de.png",Animal Planet
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/Animal-Planet/index.m3u8
+
+#EXTINF:-1 tvg-id="MTV.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/mtv-de.png",MTV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/MTV-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="DELUXE.MUSIC.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/deluxe-music-de.png",Deluxe Music
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/Deluxe-Music-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="nick.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nickelodeon-de.png",Nickelodeon
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/Nickelodeon/index.m3u8
+
+#EXTINF:-1 tvg-id="Nick.Jr..de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/nick-jr-de.png",Nick Jr.
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/Nick-Jr/index.m3u8
+
+#EXTINF:-1 tvg-id="Cartoon.Network.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/cartoon-network-de.png",Cartoon Network
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/Cartoon-Network/index.m3u8
+
+#EXTINF:-1 tvg-id="Cartoonito.de" group-title="🇩🇪 آلمان" tvg-logo="",Cartoonito
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/Cartoonito/index.m3u8
+
+#EXTINF:-1 tvg-id="Disney.Channel.de" group-title="🇩🇪 آلمان" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/germany/disney-channel-de.png",Disney Channel
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/Disney-Channel/index.m3u8
+
+#EXTINF:-1 tvg-id="" group-title="🇩🇪 آلمان" tvg-logo="",Disney Junior
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://85.237.89.70:9590/de-s/Disney-Junior/index.m3u8
 
 #EXTINF:-1 group-title="🚔 جنایی و زندان" tvg-logo="https://images.sr.roku.com/idType/roku-trc/context/trc/id/645518dc5f92519688baed84d025b14e/https%3A%2F%2Fimage.roku.com%2Fbh-uploads%2Fproduction%2FinfoHUDLogo%2F1709832057729_JAIL_IMAGE_HUD_2_Meela_Hice.png",JAIL
 #EXTVLCOPT:network-caching=2000
@@ -7056,6 +7245,15 @@ https://i.mjh.nz/.r/the-block-247-fast.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://i.mjh.nz/.r/taronga-247-fast.m3u8
 
+#EXTINF:-1 tvg-id="mjh-9mysteryparanormal-fast" tvg-logo="https://imageresizer.static9.net.au/1l9r5t0Fkyry61l_5eKpIxtv0SE=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F04%2F685323%2Fmp_squircle.png" group-title="🇦🇺 استرالیا",9Mystery&Paranormal
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://i.mjh.nz/.r/9mysteryparanormal-fast.m3u8
+
 #EXTINF:-1 tvg-id="mjh-married-at-first-sight-fast" tvg-logo="https://imageresizer.static9.net.au/OCF69HZLp4AWm0cGB8bvgx4U8mQ=/768x0/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F04%2F585176%2Fsquircle_mafs.png" group-title="🇦🇺 استرالیا",Married At First Sight
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -7164,6 +7362,24 @@ https://i.mjh.nz/.r/10-cheapseats.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://i.mjh.nz/.r/10-adultanimation.m3u8
 
+#EXTINF:-1 tvg-id="mjh-10-becker" tvg-logo="https://10.com.au/ip/s3/2023/06/28/e0449ed804aaacb1de64f87d94912dd3-1246030.png?image-profile=logo" group-title="🇦🇺 استرالیا",Becker
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://i.mjh.nz/.r/10-becker.m3u8
+
+#EXTINF:-1 tvg-id="mjh-10-aussiedramapopup" tvg-logo="https://10.com.au/ip/s3/2023/01/24/082f00086b990e915cd774644d67484c-1213111.png?image-profile=logo" group-title="🇦🇺 استرالیا",Rush
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://i.mjh.nz/.r/10-aussiedramapopup.m3u8
+
 #EXTINF:-1 tvg-id="mjh-10-prisoner-cell-block-h" tvg-logo="https://10.com.au/ip/s3/2022/09/26/b6430b0f79d6b4c9fc5c6ea295bbae03-1182444.png?image-profile=logo" group-title="🇦🇺 استرالیا",Prisoner: Cell Block H
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -7181,6 +7397,15 @@ https://i.mjh.nz/.r/10-prisoner-cell-block-h.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://i.mjh.nz/.r/10-nexttopmodel.m3u8
+
+#EXTINF:-1 tvg-id="mjh-10-world-of-survivor" tvg-logo="https://10.com.au/ip/s3/2024/09/24/6a7955dee63fad795d40332b9cfbf8ce-1340644.png?image-profile=logo" group-title="🇦🇺 استرالیا",World Of Survivor
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://i.mjh.nz/.r/10-world-of-survivor.m3u8
 
 #EXTINF:-1 tvg-id="mjh-10-mtv-the-shores" tvg-logo="https://10.com.au/ip/s3/2023/07/11/3901f5c4522a0c36cfed8630ab781a5e-1248401.png?image-profile=logo" group-title="🇦🇺 استرالیا",MTV The Shores
 #EXTVLCOPT:network-caching=2000
@@ -7217,6 +7442,15 @@ https://i.mjh.nz/.r/10-medical-emergency.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://i.mjh.nz/.r/10-crime-time.m3u8
+
+#EXTINF:-1 tvg-id="mjh-10-crime-hunters" tvg-logo="https://10.com.au/ip/s3/2024/03/06/cb69de15e7b8989a218ad25b7f6547ef-1301820.png?image-profile=logo" group-title="🇦🇺 استرالیا",Crime Hunters
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://i.mjh.nz/.r/10-crime-hunters.m3u8
 
 #EXTINF:-1 tvg-id="mjh-10-anthonybourdain" tvg-logo="https://10.com.au/ip/s3/2025/05/26/cbf83588f02110ded81566ecc62e2f0e-1380501.png?image-profile=logo" group-title="🇦🇺 استرالیا",Anthony Bourdain: Parts Unknown
 #EXTVLCOPT:network-caching=2000
@@ -7262,6 +7496,15 @@ https://i.mjh.nz/.r/10-nick-jr.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://i.mjh.nz/.r/10-spongebobsquarepants.m3u8
+
+#EXTINF:-1 tvg-id="mjh-10-nicktoons-90s" tvg-logo="https://10.com.au/ip/s3/2024/06/07/a1aaf63737e7d2076759dd850b58471a-1319376.png?image-profile=logo" group-title="🇦🇺 استرالیا",NickToons 90s
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://i.mjh.nz/.r/10-nicktoons-90s.m3u8
 
 #EXTINF:-1 tvg-id="mjh-10-nickteen" tvg-logo="https://10.com.au/ip/s3/2024/06/04/ecc540be818b29d753e036e046028a27-1318595.png?image-profile=logo" group-title="🇦🇺 استرالیا",NickTeen
 #EXTVLCOPT:network-caching=2000
@@ -8117,6 +8360,15 @@ https://partwota.cdn.mgmlcdn.com/quranrdoorg/quranrdo.stream_aac/chunklist.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8
+
+#EXTINF:-1 group-title="سوید تست",Qatar Television The Holy Quran (qatartv.akamaized.net)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8
 
 #EXTINF:-1 group-title="سوید تست",Qatar TV The Holy Quran (1080p) (qatartv.akamaized.net)
 #EXTVLCOPT:network-caching=2000
