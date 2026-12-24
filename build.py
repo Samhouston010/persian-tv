@@ -1140,6 +1140,50 @@ CRIME_CHANNELS = [
     ('Crime & Justice', 'https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/d3f49153-3920-4171-8792-249e96302f95.jpeg', 'https://32e34bca.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0NyaW1lSnVzdGljZVVLX0hMUw/playlist.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=com.rakutentv.web&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_categories=IAB1&ads.content_genre=crime%2Claw&ads.content_livestream=0&ads.device_lmt=0&ads.device_make=chrome&ads.device_model=GENERIC&ads.device_type=web&ads.device_year=1970&ads.env=prod&ads.extra_eids=&ads.gam_correlator=283910008697892&ads.gdpr_consent=&ads.ifa_type=ppid&ads.inv_partner_domain=rakuten.tv&ads.ip=185.164.139.44&ads.market=uk&ads.network_name=RakutenTV&ads.nonce=&ads.os_language=&ads.placement=1&ads.player_height=1080&ads.player_width=1920&ads.pod_type=playerpage_midroll&ads.ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads.prodq=1&ads.rating=7&ads.rtv_content_id=7154&ads.rtv_content_language=en&ads.rtvid=271858&ads.streaming_id=15be2252-8042-4f52-bae5-cf4616bb8a92&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&ads.wurl_channel_id=2108'),
 ]
 
+
+def _ukch(name, logo, stream):
+    return ('#EXTINF:-1 group-title="🇬🇧 انگلیس" tvg-logo="%s",%s' % (logo, name), stream)
+
+# 2026-12-24 owner («تمام شبکه‌ها در یه فولدر به نام انگلیس»): every UK channel of the 85.237.89.70 restream
+# (no DRM, each one tested with a real segment). Unofficial host: _alive drops whatever stops answering on each build
+# and it comes back by itself once it answers again. The host also has a de-s/ folder (German) -- not taken.
+UK_CHANNELS = [
+    _ukch("ITV1", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-1-uk.png", "http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8"),
+    _ukch("ITV2", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-2-uk.png", "http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8"),
+    _ukch("ITV3", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-3-uk.png", "http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8"),
+    _ukch("ITV4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-4-uk.png", "http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8"),
+    _ukch("ITVBe", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/itv-be-uk.png", "http://85.237.89.70:9590/uk-s/ITV-Be/index.m3u8"),
+    _ukch("BBC One", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-one-uk.png", "http://85.237.89.70:9590/uk-s/BBC-One-HD/index.m3u8"),
+    _ukch("BBC Two", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-two-uk.png", "http://85.237.89.70:9590/uk-s/BBC-Two-HD/index.m3u8"),
+    _ukch("BBC News", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-news-uk.png", "http://85.237.89.70:9590/uk-s/BBC-News/index.m3u8"),
+    _ukch("Channel 4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-4-uk.png", "http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8"),
+    _ukch("Channel 5", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/channel-5-uk.png", "http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8"),
+    _ukch("E4", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/e-4-uk.png", "http://85.237.89.70:9590/uk-s/E4/index.m3u8"),
+    _ukch("Gold", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/gold-uk.png", "http://85.237.89.70:9590/uk-s/Gold/index.m3u8"),
+    _ukch("Dave", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/dave-uk.png", "http://85.237.89.70:9590/uk-s/Dave-HD/index.m3u8"),
+    _ukch("Alibi", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/alibi-uk.png", "http://85.237.89.70:9590/uk-s/Alibi-HD/index.m3u8"),
+    _ukch("Eden", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/eden-uk.png", "http://85.237.89.70:9590/uk-s/Eden-HD/index.m3u8"),
+    _ukch("CNN International", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/cnn-international-int.png", "http://85.237.89.70:9590/uk-s/CNN/index.m3u8"),
+    _ukch("Euronews", "", "http://85.237.89.70:9590/uk-s/Euronews/index.m3u8"),
+    _ukch("Sky Cinema Action", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-cinema-action-uk.png", "http://85.237.89.70:9590/uk-s/Sky-Cinema-Action/index.m3u8"),
+    _ukch("Sony Movies", "", "http://85.237.89.70:9590/uk-s/Sony-Movies/index.m3u8"),
+    _ukch("Discovery Channel", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-channel-uk.png", "http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8"),
+    _ukch("Discovery Science", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/discovery-science-uk.png", "http://85.237.89.70:9590/uk-s/Discovery-Science/index.m3u8"),
+    _ukch("Animal Planet", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/animal-planet-uk.png", "http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8"),
+    _ukch("TLC", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/tlc-uk.png", "http://85.237.89.70:9590/uk-s/TLC/index.m3u8"),
+    _ukch("DMAX", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/dmax-uk.png", "http://85.237.89.70:9590/uk-s/Dmax/index.m3u8"),
+    _ukch("Food Network", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/food-network-uk.png", "http://85.237.89.70:9590/uk-s/Food-Network/index.m3u8"),
+    _ukch("Comedy Central", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/comedy-central-uk.png", "http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8"),
+    _ukch("MTV Music", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/mtv-music-uk.png", "http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8"),
+    _ukch("MTV Hits", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/mtv-hits-uk.png", "http://85.237.89.70:9590/uk-s/MTV-Hits/index.m3u8"),
+    _ukch("Cartoon Network", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/cartoon-network-uk.png", "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8"),
+    _ukch("Boomerang", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/boomerang-uk.png", "http://85.237.89.70:9590/uk-s/Boomerang/index.m3u8"),
+    _ukch("Cartoonito", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/cartoonito-uk.png", "http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8"),
+    _ukch("Nickelodeon", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/nickelodeon-uk.png", "http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8"),
+    _ukch("Nicktoons", "", "http://85.237.89.70:9590/uk-s/Nicktoons/index.m3u8"),
+    _ukch("Sky Kids", "https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/sky-kids-uk.png", "http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8"),
+]
+
 NEWS_CHANNELS = [
     # ─── فارسی/ایرانی ───────────────────────────────────────────────────────
     # ponytail: tv-logo/tv-logos dropped its iran/ and qatar/ country folders in a repo
@@ -1160,12 +1204,6 @@ NEWS_CHANNELS = [
     # سیمای آزادی: dynamic, see load_simay_live() — refreshed every 4h so a rotated CDN URL doesn't go dead
     # ─── عربی ───────────────────────────────────────────────────────────────
     _ch("Al Jazeera English",    _L+"/united-kingdom/aljazeera-uk.png",          "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8"),
-    # 2026-12-24 owner: UK ITV1-4 (85.237.89.70 restream, no DRM, tested 1080p/720p). Unofficial host -- _alive drops them
-    # on the build where it stops answering and they come back by themselves when it does.
-    _ch("ITV1", _L+"/united-kingdom/itv-1-uk.png", "http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8"),
-    _ch("ITV2", _L+"/united-kingdom/itv-2-uk.png", "http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8"),
-    _ch("ITV3", _L+"/united-kingdom/itv-3-uk.png", "http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8"),
-    _ch("ITV4", _L+"/united-kingdom/itv-4-uk.png", "http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8"),
     # 2026-09-24 owner: famous English news channels missing (iptv-org, tested)
     _ch("ABC News Australia", "https://i.imgur.com/BrW7gk8.png", "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8"),
     _ch("NBC News NOW", "https://i.imgur.com/JZt2qh5.png", "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003"),
@@ -2192,6 +2230,11 @@ def main():
         out.append(extinf); out.append(_AF_NORMAL); out.append(stream); out.append("")
     total += len(news)
     print(f"News: {len(news)} channels", flush=True)
+    uk = _alive(UK_CHANNELS, "UK")
+    for extinf, stream in uk:
+        out.append(extinf); out.append(_AF_NORMAL); out.append(stream); out.append("")
+    total += len(uk)
+    print(f"UK: {len(uk)} channels", flush=True)
     # 2026-10-01: crime / prison / court TV group (same list the owner's own server serves). Not liveness-filtered here:
     # the Samsung/Roku (jmp2.uk) links answer differently to GitHub's runner IPs than to real devices.
     for _n, _lg, _u in CRIME_CHANNELS:
