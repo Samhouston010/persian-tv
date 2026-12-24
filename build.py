@@ -1160,6 +1160,12 @@ NEWS_CHANNELS = [
     # سیمای آزادی: dynamic, see load_simay_live() — refreshed every 4h so a rotated CDN URL doesn't go dead
     # ─── عربی ───────────────────────────────────────────────────────────────
     _ch("Al Jazeera English",    _L+"/united-kingdom/aljazeera-uk.png",          "https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8"),
+    # 2026-12-24 owner: UK ITV1-4 (85.237.89.70 restream, no DRM, tested 1080p/720p). Unofficial host -- _alive drops them
+    # on the build where it stops answering and they come back by themselves when it does.
+    _ch("ITV1", _L+"/united-kingdom/itv-1-uk.png", "http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8"),
+    _ch("ITV2", _L+"/united-kingdom/itv-2-uk.png", "http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8"),
+    _ch("ITV3", _L+"/united-kingdom/itv-3-uk.png", "http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8"),
+    _ch("ITV4", _L+"/united-kingdom/itv-4-uk.png", "http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8"),
     # 2026-09-24 owner: famous English news channels missing (iptv-org, tested)
     _ch("ABC News Australia", "https://i.imgur.com/BrW7gk8.png", "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8"),
     _ch("NBC News NOW", "https://i.imgur.com/JZt2qh5.png", "https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003"),
