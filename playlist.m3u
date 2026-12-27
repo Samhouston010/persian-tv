@@ -207,6 +207,14 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-persia/818ee8e4b592dc4976
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://hls.mbcpersia.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/persian-tv@master/logos/fx1.png" tvg-id="FX1.ir" group-title="📺 پرشیانا",FX TV 1
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://fxtvhls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/persian-tv@master/logos/fx2.png" tvg-id="FX2.ir" group-title="📺 پرشیانا",FX TV 2
 #EXTVLCOPT:network-caching=2000
@@ -901,6 +909,42 @@ https://dash.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1442/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/e7794252-1b2a-4e65-98f7-b1bdfcf869cc/default" group-title="تلوبیون Catch-up VOD: شبکه یک",سپیده - 6 دی 1405 • 12/27 21:30
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tv1/0x16d6b49c/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/46b958b6-5249-4dad-b697-4dc1fca76ca7/default" group-title="تلوبیون Catch-up VOD: شبکه یک",کتاب یک (شبکه یک) - 6 دی 1405 • 12/27 21:11
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tv1/0x16d6b38f/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/2b09e214-629f-4b1c-a288-828672db40ce/default" group-title="تلوبیون Catch-up VOD: شبکه یک",بیان (شبکه 1) - 6 دی 1405 • 12/27 19:57
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tv1/0x16d6a87c/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/62d8e84a-86d7-4ae3-8a5f-4d6fcd1e6a19/default" group-title="تلوبیون Catch-up VOD: شبکه یک",بلندای همت - 6 دی 1405 • 12/27 19:44
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tv1/0x16d6a7ad/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/9e9d684b-e863-4605-9d58-66d85d5012ac/default" group-title="تلوبیون Catch-up VOD: شبکه یک",خاطرات پیشرفت - 6 دی 1405 • 12/27 18:31
 #EXTVLCOPT:network-caching=8000
 #EXTVLCOPT:http-reconnect=true
@@ -1072,6 +1116,14 @@ https://tw-relay.samhouston010.workers.dev/tw/a/tv1/0x16d68ec7/master.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://tw-relay.samhouston010.workers.dev/tw/a/tv1/0x16d68c62/master.m3u8
 
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/656106ea-c960-4f52-994f-917bbe80620a/default" group-title="تلوبیون Catch-up VOD: شبکه یک",خاطرات پیشرفت - 5 دی 1405 • 12/26 18:29
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tv1/0x16d6a384/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/68b1b4fb-4638-406f-9423-1dc03cfdfa1b/default" group-title="تلوبیون Catch-up VOD: شبکه یک",اخبار نیمروزی - 5 دی 1405 • 12/26 17:30
 #EXTVLCOPT:network-caching=8000
@@ -1217,41 +1269,23 @@ https://tw-relay.samhouston010.workers.dev/tw/a/tv1/0x16d679b9/master.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://tw-relay.samhouston010.workers.dev/tw/a/tv1/0x16d67963/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/a8ead9a6-7bd9-47cc-93f8-3cac3ade6502/default" group-title="تلوبیون Catch-up VOD: شبکه یک",جان فدا - 4 دی 1405 • 12/25 20:56
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/7818f706-6b51-42eb-a64c-af328d3f5b8e/default" group-title="تلوبیون Catch-up VOD: شبکه دو",کارآگاهان کوچک - قسمت ۲۳ • 12/27 20:56
 #EXTVLCOPT:network-caching=8000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/tv1/0x16d678ce/master.m3u8
+https://tw-relay.samhouston010.workers.dev/tw/a/tv2/0x16d6a9eb/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/aa60bea1-2d48-413e-bbdd-fcb4be9e0c81/default" group-title="تلوبیون Catch-up VOD: شبکه یک",ادعیه و زیارت (شبکه 1) - مسجد مقدس جمکران - دعای اعمال ام داوود -4 دی 1405 • 12/25 20:10
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/981636c5-e4a7-46a6-90ba-fbf429734490/default" group-title="تلوبیون Catch-up VOD: شبکه دو",برنامه اجتماعی (شبکه 2) - فصل وصل -  ۶ دی ۱۴۰۵ • 12/27 18:44
 #EXTVLCOPT:network-caching=8000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/tv1/0x16d67899/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/2ab31c8e-ebb2-4aed-a268-b6e313c1d2da/default" group-title="تلوبیون Catch-up VOD: شبکه یک",سپیده - مستند - 4 دی 1405 • 12/25 19:51
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/tv1/0x16d677df/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/b13f4262-ab73-445f-a492-46fcb0838652/default" group-title="تلوبیون Catch-up VOD: شبکه یک",ابو زینب • 12/25 18:27
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/tv1/0x16d677b2/master.m3u8
+https://tw-relay.samhouston010.workers.dev/tw/a/tv2/0x16d6a3aa/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/3c18cef9-42ae-405c-b412-35961e5b9df5/default" group-title="تلوبیون Catch-up VOD: شبکه دو",زمانه - گزیده -  ۶ دی ۱۴۰۵ • 12/27 17:52
 #EXTVLCOPT:network-caching=8000
@@ -1567,6 +1601,42 @@ https://tw-relay.samhouston010.workers.dev/tw/a/tv2/0x16d67256/master.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://tw-relay.samhouston010.workers.dev/tw/a/tv2/0x16d6723b/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/f2815517-4dd4-4a6a-bcae-721a3acc824c/default" group-title="تلوبیون Catch-up VOD: شبکه سه",اذان و نماز (شبکه ۳) - 6 دی 1405 - بخش 3 • 12/27 20:42
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tv3/0x16d6a928/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/55f7bf02-c040-4faa-86e4-e929d22a958a/default" group-title="تلوبیون Catch-up VOD: شبکه سه",روی ماه هلال احمر - 6 دی 1405 • 12/27 19:28
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tv3/0x16d6a7a4/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/b45b17e2-a3d2-470f-9406-25670d754ee9/default" group-title="تلوبیون Catch-up VOD: شبکه سه",سمت خدا 1405 - ۶ دی ۱۴۰۵ - حجت الاسلام دکتر رفیعی • 12/27 16:35
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tv3/0x16d6a1ad/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/65658b2c-3fd7-425c-8310-247d4105d7f7/default" group-title="تلوبیون Catch-up VOD: شبکه سه",سرآشپز - پیشنهاد سرآشپز - ساندویچ کروک • 12/27 16:09
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tv3/0x16d6a097/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/6a490f73-d381-4f10-b2b6-8266bcc60c3a/default" group-title="تلوبیون Catch-up VOD: شبکه سه",مهان - 6 دی 1405 - بخش 1 • 12/27 15:56
 #EXTVLCOPT:network-caching=8000
@@ -1892,42 +1962,6 @@ https://tw-relay.samhouston010.workers.dev/tw/a/tv3/0x16d67f3f/master.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://tw-relay.samhouston010.workers.dev/tw/a/tv3/0x16d67dd5/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/06332369-ed33-41fa-ae26-e4e734287a1b/default" group-title="تلوبیون Catch-up VOD: شبکه سه",میداندار - 4 دی 1405 • 12/26 00:55
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/tv3/0x16d67d83/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/6db67618-3f18-49b3-bd80-daba2e9bbe02/default" group-title="تلوبیون Catch-up VOD: شبکه سه",پیشمرگ - قسمت 1 • 12/26 00:04
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/tv3/0x16d67ce8/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/0da11c48-749b-4f07-a904-02480f0b08df/default" group-title="تلوبیون Catch-up VOD: شبکه سه",پانتولیگ (فصل ششم) - 4 دی 1405 • 12/25 23:02
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/tv3/0x16d67bcb/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/211200d9-424d-439e-9fe0-4bf66b0aa39f/default" group-title="تلوبیون Catch-up VOD: شبکه سه",سیاست خارجی ۱۴۰5 - 4 دی 1405 • 12/25 22:11
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/tv3/0x16d67a72/master.m3u8
-
 #EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/03011d32-4292-405d-8bb1-b8187795651e/default" group-title="تلوبیون Catch-up VOD: شبکه چهار",زلال اندیشه 1405 (شبکه ۴) - 6 دی 1405 - بخش 3 • 12/27 15:25
 #EXTVLCOPT:network-caching=8000
 #EXTVLCOPT:http-reconnect=true
@@ -2224,6 +2258,60 @@ https://tw-relay.samhouston010.workers.dev/tw/a/tv4/0x16d67150/master.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://tw-relay.samhouston010.workers.dev/tw/a/tv4/0x16d6714d/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/5e080ae1-4587-460b-966f-18b10d6476cf/default" group-title="تلوبیون Catch-up VOD: شبکه پنج (تهران)",لحظه های وحشی ایران - 6 دی 1405 • 12/27 22:02
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tehran/0x16d6b48d/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/d727502e-ed82-449a-a16e-253d7d4baabd/default" group-title="تلوبیون Catch-up VOD: شبکه پنج (تهران)",اخبار تهران - 6 دی 1405 • 12/27 21:30
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tehran/0x16d6b416/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/5f0952d9-d86a-4203-b8e8-900760e54c03/default" group-title="تلوبیون Catch-up VOD: شبکه پنج (تهران)",به خانه بر می گردیم 1405 - 6 دی 1405 • 12/27 19:29
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tehran/0x16d6a958/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/0d1afe4e-d51d-48aa-a8d4-e957f1e68e57/default" group-title="تلوبیون Catch-up VOD: شبکه پنج (تهران)",دلبرونه - 6 دی 1405 • 12/27 18:36
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tehran/0x16d6a316/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/f9f34b1b-0a88-40f6-8d4c-7f37dc0ac551/default" group-title="تلوبیون Catch-up VOD: شبکه پنج (تهران)",بچه ها بیایید تماشا - 6 دی 1405 • 12/27 17:45
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tehran/0x16d6a2f7/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/879a9763-1f2e-4574-9255-80ebd77626f0/default" group-title="تلوبیون Catch-up VOD: شبکه پنج (تهران)",تا نیایش 1405 - 6 دی 1405 • 12/27 16:00
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/tehran/0x16d6a127/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/4470d563-c253-4ef2-b18c-45b80ef0a770/default" group-title="تلوبیون Catch-up VOD: شبکه پنج (تهران)",سلام تهران 1405 - 6 دی 1405 • 12/27 10:30
 #EXTVLCOPT:network-caching=8000
@@ -2531,23 +2619,149 @@ https://tw-relay.samhouston010.workers.dev/tw/a/tehran/0x16d67547/master.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://tw-relay.samhouston010.workers.dev/tw/a/tehran/0x16d6748c/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/c8b4e4e7-010f-4830-92a9-a78a777d2f36/default" group-title="تلوبیون Catch-up VOD: شبکه پنج (تهران)",مستند 5 - 4دی 1405 • 12/25 09:46
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/7a11b3cb-7764-4b5b-a4e0-2392bf778315/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 19:00 - ۶ دی ۱۴۰۵ • 12/27 22:30
 #EXTVLCOPT:network-caching=8000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/tehran/0x16d67218/master.m3u8
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6b523/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/09aa1de7-e0b7-47db-a4a0-edc41947ecc5/default" group-title="تلوبیون Catch-up VOD: شبکه پنج (تهران)",سدره - 4 دی 1405 • 12/25 03:35
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/3b03961b-be15-4933-8981-252e96c9f029/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",روی خط خبر - ۶ دی ۱۴۰۵ - عباس گودرزی • 12/27 22:14
 #EXTVLCOPT:network-caching=8000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/tehran/0x16d67212/master.m3u8
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6b4a8/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/4fdcfe9c-e45a-4a42-bc73-f0626586a74f/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",خبر اقتصادی - ۶ دی ۱۴۰۵ • 12/27 22:00
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6b46e/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/04cfd015-7f8a-42da-a7a9-52accc2ea177/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",توصیه های هواشناسی کشاورزی - ۶ دی ۱۴۰۵ • 12/27 21:53
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6b455/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/813bbd85-87ea-4ab3-81f6-191dc92175f2/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",بدون تعارف 1405 - ۶ دی ۱۴۰۵ • 12/27 21:40
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6b456/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/13a81a02-3ab5-4c77-84d2-755b03faa332/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 18:00 (خبر) - ۶ دی ۱۴۰۵ • 12/27 21:30
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6b395/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/02236c34-5afb-4ba7-a6a8-aae1a51d6cf0/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",درنگ - مالدیو علیه صهیونیست‌ها - ۶ دی ۱۴۰۵ • 12/27 21:26
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6b17e/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/6654635a-0a93-4638-801b-805bc0f0b1fe/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ورزشی ساعت 17:۴۵ (خبر) - ۶ دی ۱۴۰۵ • 12/27 21:15
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6aa1f/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/60be1f02-1001-42de-ab14-a9b5b1c10ac6/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",صف اول (خبر) - ۶ دی ۱۴۰۵ • 12/27 20:40
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6a977/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/29cfcad5-dfae-464c-a5cb-41de37d4e4b7/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 17:00 (خبر) - ۶ دی ۱۴۰۵ • 12/27 20:30
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6a892/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/8893ee6b-f0a6-49f4-85b0-cf05961d914b/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",جهان نما - ۶ دی ۱۴۰۵ • 12/27 20:17
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6a891/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/db908666-21df-4b17-b393-856939e7698f/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 16:30 - ۶ دی ۱۴۰۵ • 12/27 20:00
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6a808/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/b4041a89-d37e-4cbe-9712-c7019acdf8e6/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",مستند خبر - غزه - جنگ علیه بیمارستان‌ها - قسمت دوم - ۶ دی ۱۴۰۵ • 12/27 19:39
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6a807/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/6b50eab3-acc9-46f6-ae21-0417bc097a77/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 16:00 - ۶ دی ۱۴۰۵ • 12/27 19:30
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6a786/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/b13e992e-46cf-41c6-a10a-a965b453fec9/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",روایت همدلی - ۶ دی ۱۴۰۵ • 12/27 19:10
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6a785/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/97ec74a9-198f-40b4-b9a8-4af62cf99bc9/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",میز اقتصاد (خبر) - ۶ دی ۱۴۰۵ • 12/27 18:30
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6a314/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/ffa85942-f5dd-4143-9d8f-2c4ebc9271f0/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 14:00 - 6 دی 1405 • 12/27 17:29
 #EXTVLCOPT:network-caching=8000
@@ -2765,149 +2979,41 @@ https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d699d3/master.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d699d5/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/c9f8d0bf-2980-4a8b-9461-99bf6a15b1f3/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 7:00 (خبر) - ۶ دی ۱۴۰۵ • 12/27 10:30
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/ca42d054-eee8-4d9f-8386-366138677302/default" group-title="تلوبیون Catch-up VOD: آی‌فیلم",شما و آی فیلم (سری جدید) - ۶ دی ۱۴۰۵ • 12/27 22:18
 #EXTVLCOPT:network-caching=8000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d699d4/master.m3u8
+https://tw-relay.samhouston010.workers.dev/tw/a/ifilm/0x16d6b49b/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/16382d9f-f8de-4a71-826e-90c889487609/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 6:00 (خبر) - ۶ دی ۱۴۰۵ • 12/27 09:30
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/495c3b75-e8dd-4c5f-a0b1-f053c38803e7/default" group-title="تلوبیون Catch-up VOD: آی‌فیلم",فاصله ها - قسمت ۳۰ • 12/27 21:30
 #EXTVLCOPT:network-caching=8000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d6990b/master.m3u8
+https://tw-relay.samhouston010.workers.dev/tw/a/ifilm/0x16d6b493/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/751b7464-50a5-49ae-b167-33f76f2d5134/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 5:00 - ۶ دی ۱۴۰۵ • 12/27 08:30
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/6637a210-3bdb-42a8-af32-910900de2f32/default" group-title="تلوبیون Catch-up VOD: آی‌فیلم",خانه ما - قسمت ۲۲ • 12/27 20:30
 #EXTVLCOPT:network-caching=8000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d69904/master.m3u8
+https://tw-relay.samhouston010.workers.dev/tw/a/ifilm/0x16d6b250/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/9d12a35c-75ae-4367-b773-dafe1894e768/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 4:00 - ۶ دی ۱۴۰۵ • 12/27 07:30
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/4ec92506-eaea-46d0-9e66-52097248c9fc/default" group-title="تلوبیون Catch-up VOD: آی‌فیلم",دخترم نرگس - قسمت ۱۸ • 12/27 19:30
 #EXTVLCOPT:network-caching=8000
 #EXTVLCOPT:http-reconnect=true
 #EXTVLCOPT:http-continuous=true
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d69903/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/c9223f2a-d986-4609-b88d-c81bb57086c3/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 3:00 (خبر) - ۶ دی ۱۴۰۵ • 12/27 06:30
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d698ff/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/2bea0600-219a-4322-81b7-002f07358808/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 2:00 (خبر) - ۶ دی ۱۴۰۵ • 12/27 05:30
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d698f7/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/9d208862-3aab-4d09-ae89-ed466b9a40cb/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 1:00 - 6 دی ۱۴۰۵ • 12/27 04:30
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d698e0/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/68516d94-6839-49ea-a687-10692e7e7a47/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 24:00 (خبر) - 6 دی ۱۴۰۵ • 12/27 03:30
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d69880/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/38c58c26-76ac-4954-b5a4-cc01b41b0dd3/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",جهان امروز - ۵ دی ۱۴۰۵ • 12/27 02:39
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d697b2/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/9e8837dc-c7c2-45e5-b1d3-da2f095ffb0b/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 23:00 (خبر) - ۵ دی ۱۴۰۵ • 12/27 02:30
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d696dd/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/377de187-ff67-4bf5-8b09-c8cf39959a3a/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",گفتگوی ویژه خبری - ۵ دی ۱۴۰۵ - حسین افشین • 12/27 01:25
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d696ac/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/4234943f-efae-46e8-85da-b6040c7f05b8/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 21:00 - ۵ دی ۱۴۰۵ • 12/27 00:29
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d69457/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/7e31ca15-b8ae-4f68-b6db-edbd80a74ca8/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",با خبرنگاران - ۵ دی ۱۴۰۵ • 12/27 00:20
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d69361/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/2048e201-1997-4b22-852a-7f8e6f962155/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",روایت حضور - ۵ دی ۱۴۰۵ • 12/26 23:51
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d692e7/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/19939095-86fb-40f2-ab69-a21864ae0c04/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",به وقت ایران - ۵ دی ۱۴۰۵ • 12/26 22:46
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d692b4/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/ba436ec4-a505-43a4-be5d-62de3f24fd68/default" group-title="تلوبیون Catch-up VOD: شبکه خبر",اخبار ساعت 19:00 - ۵ دی ۱۴۰۵ • 12/26 22:30
-#EXTVLCOPT:network-caching=8000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://tw-relay.samhouston010.workers.dev/tw/a/irinn/0x16d690f5/master.m3u8
+https://tw-relay.samhouston010.workers.dev/tw/a/ifilm/0x16d6a832/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/4f669498-59cc-4c1f-90cc-aa8ab8e28cd0/default" group-title="تلوبیون Catch-up VOD: آی‌فیلم",شما و آی فیلم (سری جدید) - ۵ دی ۱۴۰۵ • 12/27 03:22
 #EXTVLCOPT:network-caching=8000
@@ -3098,6 +3204,78 @@ https://tw-relay.samhouston010.workers.dev/tw/a/ifilm/0x16d67848/master.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://tw-relay.samhouston010.workers.dev/tw/a/ifilm/0x16d67845/master.m3u8
 
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/2e4c2ede-3d7c-429f-825d-3da90c694437/default" group-title="تلوبیون Catch-up VOD: شبکه جهان‌بین",تلاوت قرآن (جهانبین) - 6 دی 1405 • 12/27 20:53
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/jahanbin/0x16d6b372/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/077160aa-be19-4928-a6d1-2d2494707cbc/default" group-title="تلوبیون Catch-up VOD: شبکه جهان‌بین",اخبار ساعت 17:00 (جهانبین) - 6 دی 1405 • 12/27 20:30
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/jahanbin/0x16d6b34c/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/55d410a1-2211-420a-b341-be443c53007e/default" group-title="تلوبیون Catch-up VOD: شبکه جهان‌بین",حدیث کسا - 6 دی 1405 • 12/27 15:50
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/jahanbin/0x16d6afe7/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/58b4a5bf-7eb0-4d7a-b57f-92410efd7fb0/default" group-title="تلوبیون Catch-up VOD: شبکه جهان‌بین",تلاوت قرآن (جهانبین) - 6 دی 1405 • 12/27 15:32
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/jahanbin/0x16d6ae77/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/149283ed-f863-4ea4-b3b9-e7cb5c76b342/default" group-title="تلوبیون Catch-up VOD: شبکه جهان‌بین",اخبار ساعت 11:00 (جهانبین) - 6 دی 1405 • 12/27 14:29
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/jahanbin/0x16d6acb2/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/4ecbadcf-1322-4969-a929-c50c00f7465d/default" group-title="تلوبیون Catch-up VOD: شبکه جهان‌بین",زیر یک سقف (جهانبین) - 6 دی 1405 • 12/27 13:23
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/jahanbin/0x16d6aa1d/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/ab804086-86fa-438d-b70d-72bc051402be/default" group-title="تلوبیون Catch-up VOD: شبکه جهان‌بین",مسابقه راز دیار برفی (جهانبین) - 6 دی 1405 • 12/27 09:34
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/jahanbin/0x16d6aa19/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/19aec7eb-3721-446b-bdd4-fc62766beeb3/default" group-title="تلوبیون Catch-up VOD: شبکه جهان‌بین",تلاوت قرآن (جهانبین) - 6 دی 1405 • 12/27 09:02
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/jahanbin/0x16d6aa0c/master.m3u8
+
 #EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/2b34ca38-6d7a-4fba-8487-53f4ef3a9068/default" group-title="تلوبیون Catch-up VOD: شبکه جهان‌بین",مروری بر خبرهای روز - 5 دی 1405 • 12/27 02:31
 #EXTVLCOPT:network-caching=8000
 #EXTVLCOPT:http-reconnect=true
@@ -3107,6 +3285,14 @@ https://tw-relay.samhouston010.workers.dev/tw/a/ifilm/0x16d67845/master.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://tw-relay.samhouston010.workers.dev/tw/a/jahanbin/0x16d69fc2/master.m3u8
 
+#EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/0cee2d52-879d-4ce8-a7b3-eb9c99080abd/default" group-title="تلوبیون Catch-up VOD: شبکه جهان‌بین",شب های بام ایران - 5 دی 1405 • 12/27 00:16
+#EXTVLCOPT:network-caching=8000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://tw-relay.samhouston010.workers.dev/tw/a/jahanbin/0x16d69fb2/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://static.telewebion.net/episodeImages/c168670a-4b1d-4d0b-b231-a3b01c5ecf56/default" group-title="تلوبیون Catch-up VOD: شبکه جهان‌بین",برنامه اجتماعی (جهانبین) - تجمع مردمی - 5 دی 1405 • 12/26 23:54
 #EXTVLCOPT:network-caching=8000
@@ -4314,15 +4500,6 @@ https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
 
-#EXTINF:-1 group-title="📰 خبر" tvg-logo="https://i.imgur.com/V055t5e.png",Al Masirah Mubasher (شبکه‌ی حوثی‌ها)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
-
 #EXTINF:-1 group-title="📰 خبر" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/lebanon/al-manar-lb.png",Al Manar (شبکه‌ی حزب‌الله)
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -5517,6 +5694,14 @@ https://aenetworks.global.transmit.live/hls/68b76f7c793640e982cd670c/v1/aenetwor
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://jmp2.uk/stvp-USAJ3504547A
 
+#EXTINF:-1 group-title="🚔 جنایی و زندان" tvg-logo="https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/d3f49153-3920-4171-8792-249e96302f95.jpeg",Crime & Justice
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://32e34bca.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX0NyaW1lSnVzdGljZVVLX0hMUw/playlist.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=com.rakutentv.web&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_categories=IAB1&ads.content_genre=crime%2Claw&ads.content_livestream=0&ads.device_lmt=0&ads.device_make=chrome&ads.device_model=GENERIC&ads.device_type=web&ads.device_year=1970&ads.env=prod&ads.extra_eids=&ads.gam_correlator=283910008697892&ads.gdpr_consent=&ads.ifa_type=ppid&ads.inv_partner_domain=rakuten.tv&ads.ip=185.164.139.44&ads.market=uk&ads.network_name=RakutenTV&ads.nonce=&ads.os_language=&ads.placement=1&ads.player_height=1080&ads.player_width=1920&ads.pod_type=playerpage_midroll&ads.ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads.prodq=1&ads.rating=7&ads.rtv_content_id=7154&ads.rtv_content_language=en&ads.rtvid=271858&ads.streaming_id=15be2252-8042-4f52-bae5-cf4616bb8a92&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&ads.wurl_channel_id=2108
 
 #EXTINF:-1 tvg-id="" tvg-name="MBC 1" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="MBC HD",MBC 1
 #EXTVLCOPT:network-caching=2000
@@ -5923,6 +6108,14 @@ https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/pub-nooldraybinbdh/li
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist_b4500000.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Alrai HD" tvg-logo="https://i.imgur.com/h9UwGar.png" group-title="📺 عربی",Alrai HD
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://svs.itworkscdn.net/alraitvlive/alraitv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Bahrain HD" tvg-logo="https://i.imgur.com/Gbra6fM.png" group-title="📺 عربی",Bahrain HD
 #EXTVLCOPT:network-caching=2000
@@ -5969,6 +6162,14 @@ https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist_b450
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="alrai" tvg-logo="" group-title="📺 عربی",alrai
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://svs.itworkscdn.net/alraitvlive/alraitv.smil/alraitv_source_chunks.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="alhadath" tvg-logo="" group-title="📺 عربی",alhadath
 #EXTVLCOPT:network-caching=2000
@@ -6060,6 +6261,14 @@ https://abcnews-streams.akamaized.net/hls/live/2023569-b/abcnews10/master.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://static.france24.com/live/F24_EN_HI_HLS/live_web.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="mtv LEB" tvg-logo="" group-title="📺 عربی",mtv LEB
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://clvod.itworkscdn.net/mtvvod/smil:itwfcdn/mtvlebanon/1140335-WL1815w9C601Qf6.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="DW en" tvg-logo="" group-title="📺 عربی",DW en
 #EXTVLCOPT:network-caching=2000
@@ -6187,8 +6396,32 @@ https://liveprodeuwest.akamaized.net/eu1/Channel-EUTVqvs-AWS-ireland-1/Source-EU
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/5fb5844bf5514d0007945bda/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
 
+#EXTINF:-1 tvg-id="" tvg-name="alrayyan" tvg-logo="" group-title="📺 عربی",alrayyan
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://svs.itworkscdn.net/alrayyanlive/alrayyan.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="alrayyan qadeem" tvg-logo="" group-title="📺 عربی",alrayyan qadeem
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://svs.itworkscdn.net/alrayyanqadeemlive/alrayyanqadeem.smil/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="OTV" tvg-logo="" group-title="📺 عربی",OTV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://svs.itworkscdn.net/otvlebanonlive/otv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="SYRIA TV" tvg-logo="" group-title="📺 عربی",SYRIA TV
 #EXTVLCOPT:network-caching=2000
@@ -6208,6 +6441,14 @@ https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://ciner.daioncdn.net/bloomberght/bloomberght_720p.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Redbull TV" tvg-logo="" group-title="📺 عربی",Redbull TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="aljazeera FHD" tvg-logo="" group-title="📺 عربی",aljazeera FHD
 #EXTVLCOPT:network-caching=2000
@@ -6344,8 +6585,32 @@ http://185.121.1.163:8083/FootballHD/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="BIZ Cinema" tvg-logo="https://biztv.uz/static/media/biz-cinema.286b83dc.png" group-title="ازبکستان",BIZ Cinema
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://fl.biztv.media/cinema_720_EMfSyXgoRdiIHgldXTZICucKTIeCKO/index.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="BIZ Music" tvg-logo="https://i.ibb.co/DfsCJwk/Uz-biz-music-5462.jpg" group-title="ازبکستان",BIZ Music
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://fl.biztv.media/music_720_QAKpGmVUjaPApCNjpsgBxrdqNihAkl/index.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="BIZ TV" tvg-logo="https://biztv.uz/static/media/logo.5f993187.png" group-title="ازبکستان",BIZ TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://fl.biztv.media/biz_tv_720_uni8jhub4h8fub4idejswh8dh3j94finbu4nidj39inwsj92in3d/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Bolajon" tvg-logo="https://i.imgur.com/s7o0ifu.png" group-title="ازبکستان",Bolajon
 #EXTVLCOPT:network-caching=2000
@@ -6356,6 +6621,14 @@ https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1007/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Cheksiz TV" tvg-logo="https://i.imgur.com/f7hHmmR.jpeg" group-title="ازبکستان",Cheksiz TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://fl.biztv.media/cheksiz_tv_480_unif7hujidth7f4du83jrhuid3k94j8hfj8d93eubych8eju93n4ubt/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Dasturxon TV" tvg-logo="https://i.imgur.com/APM2ej5.jpeg" group-title="ازبکستان",Dasturxon TV
 #EXTVLCOPT:network-caching=2000
@@ -6447,6 +6720,14 @@ https://stream8.cinerama.uz/1497/tracks-v1a1/mono.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1014/tracks-v1a1/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="MiMi TV" tvg-logo="https://i.imgur.com/NmQglPa.png" group-title="ازبکستان",MiMi TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://fl.biztv.media/MiMiTV_720/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Muz TV Uzbekistan" tvg-logo="https://s8.vcdn.biz/static/f/6010782281/image.jpg" group-title="ازبکستان",Muz TV Uzbekistan
 #EXTVLCOPT:network-caching=2000
@@ -6601,6 +6882,14 @@ https://stream8.cinerama.uz/1002/tracks-v1a1/playlist.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="31 Kanal" tvg-logo="https://31.kz/noimage.png" group-title="قزاقستان",31 Kanal
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://stream.mcquack.net/388/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Abai TV" tvg-logo="https://i.imgur.com/Nw2R7Dq.png" group-title="قزاقستان",Abai TV
 #EXTVLCOPT:network-caching=2000
@@ -6611,7 +6900,23 @@ https://stream8.cinerama.uz/1016/tracks-v1a1/mono.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Alau TV" tvg-logo="https://i.imgur.com/gK6ZRzp.png" group-title="قزاقستان",Alau TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://otv.wotom.net/alau/stream.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Astana TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7b/Astana_TV_Logo.png" group-title="قزاقستان",Astana TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://stream.mcquack.net/28/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Balapan HD" tvg-logo="https://vote.rtrk.kz/img/balapan-logo.png" group-title="قزاقستان",Balapan HD
 #EXTVLCOPT:network-caching=2000
@@ -6622,6 +6927,14 @@ https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Channel 7 (Kazakhstan)" tvg-logo="https://i.imgur.com/LebKU09.png" group-title="قزاقستان",Channel 7 (Kazakhstan)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://stream.mcquack.net/27/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Jibek Joly HD" tvg-logo="https://i.imgur.com/SqyXtgK.png" group-title="قزاقستان",Jibek Joly HD
 #EXTVLCOPT:network-caching=2000
@@ -6632,6 +6945,14 @@ https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="KTK" tvg-logo="https://i.imgur.com/BurrNTo.png" group-title="قزاقستان",KTK
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://stream.mcquack.net/26/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="KTK HD" tvg-logo="https://i.imgur.com/BurrNTo.png" group-title="قزاقستان",KTK HD
 #EXTVLCOPT:network-caching=2000
@@ -6642,6 +6963,14 @@ https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="NTK" tvg-logo="https://i.imgur.com/hHSCH4L.png" group-title="قزاقستان",NTK
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://stream.mcquack.net/389/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Qazaqstan" tvg-logo="https://i.imgur.com/oI8g396.png" group-title="قزاقستان",Qazaqstan
 #EXTVLCOPT:network-caching=2000
@@ -6652,6 +6981,14 @@ http://89.218.30.37/ktklive/live.hq/playlist.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv
 
+#EXTINF:-1 tvg-id="" tvg-name="Qazaqstan HD" tvg-logo="https://i.imgur.com/oI8g396.png" group-title="قزاقستان",Qazaqstan HD
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://stream.mcquack.net/71/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Qazaqstan International" tvg-logo="https://cdn.qazaqstan.tv/qazaqstan.png?w=420&h=196&format=png&resize=aspectfill&g=centeralt=" group-title="قزاقستان",Qazaqstan International
 #EXTVLCOPT:network-caching=2000
@@ -6662,6 +6999,14 @@ https://fs.uplink.kz/qazaqstan/mono.m3u8?token=onlinetv
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1431/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="Rika TV" tvg-logo="https://i.imgur.com/KJHWZ3B.png" group-title="قزاقستان",Rika TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Silk Way" tvg-logo="https://i.imgur.com/SJNDksF.png" group-title="قزاقستان",Silk Way
 #EXTVLCOPT:network-caching=2000
@@ -6933,6 +7278,14 @@ https://xykt-fix.github.io/liveh42-syhtv-mn/7Channel_HD/03.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/DASH-FTA/SoyonGegeeruulegch.mpd
 
+#EXTINF:-1 tvg-id="" tvg-name="Star TV (Mongolia)" tvg-logo="https://www.mongolsat.mn/assets/img/channel/15.png" group-title="مغولستان",Star TV (Mongolia)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://cdn4.skygo.mn/live/disk1/Star/DASH-FTA/Star.mpd
 
 #EXTINF:-1 tvg-id="" tvg-name="Suld TV" tvg-logo="https://www.mongolsat.mn/assets/img/channel/20.png" group-title="مغولستان",Suld TV
 #EXTVLCOPT:network-caching=2000
@@ -7132,6 +7485,14 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://stream8.cinerama.uz/1212/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-id="Keshet 12" tvg-name="Keshet 12" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/keshet12.png" group-title="📡 اسرائیل",Keshet 12
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://stream.mcquack.net/294/index.m3u8
 
 #EXTINF:-1 tvg-id="Kan 11" tvg-name="Kan 11" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/kan11.default.svg" group-title="📡 اسرائیل",Kan 11
 #EXTVLCOPT:network-caching=2000
@@ -7160,6 +7521,14 @@ https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan11/live.livx/playli
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/kan_edu/live.livx/playlist.m3u8?dvr=21600000
 
+#EXTINF:-1 tvg-name="Makan 33" tvg-logo="https://raw.githubusercontent.com/picons/picons/master/build-source/logos/kan11.default.svg" group-title="📡 اسرائیل",Makan 33
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://r.il.cdn-redge.media/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8?dvr=21600000
 
 #EXTINF:-1 tvg-id="Reshet 13" tvg-name="Reshet 13" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/israel-tv@main/logos/reshet13.png" group-title="📡 اسرائیل",Reshet 13
 #EXTVLCOPT:network-caching=2000
@@ -7332,6 +7701,14 @@ https://d1m1xk35ma8qfl.cloudfront.net/master.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
 
+#EXTINF:-1 group-title="🏈 اسپرت" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png",NFL Network
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-id="MLB.Network.HD.us2" group-title="🏈 اسپرت" tvg-logo="https://i.imgur.com/ym3su2J.png",MLB Channel
 #EXTVLCOPT:network-caching=2000
@@ -7341,7 +7718,6 @@ https://pb-we3ltka9xobj6.akamaized.net/master.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://pb-2y9ox4r1fy550.akamaized.net/playlist.m3u8
-
 
 #EXTINF:-1 tvg-id="Yes.Network.us2" group-title="🏈 اسپرت" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/YES_Network_logo.svg/960px-YES_Network_logo.svg.png",Yes Network
 #EXTVLCOPT:network-caching=2000
@@ -8261,51 +8637,6 @@ https://live.presstv.co.uk/hls/presstv_4_482/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live.presstv.co.uk/hls/hispantv_4_482/index.m3u8
 
-#EXTINF:-1 group-title="سوید تست",شبکه ورزش (adabmedia)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://cp11.adabmedia.com/hls2/varzeshtest.m3u8
-
-#EXTINF:-1 group-title="سوید تست",شبکه سه (adabmedia)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://cp11.adabmedia.com/hls2/tv3test.m3u8
-
-#EXTINF:-1 group-title="سوید تست",شبکه سه پشتیبان (adabmedia)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://cp11.adabmedia.com/hls2/tv3.m3u8
-
-#EXTINF:-1 group-title="سوید تست",Persiana Sports (adabmedia)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://cp11.adabmedia.com/hls2/persiana.m3u8
-
-#EXTINF:-1 group-title="سوید تست",beIN Sports 1 (adabmedia)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://cp11.adabmedia.com/hls2/bein1.m3u8
-
 #EXTINF:-1 group-title="سوید تست",Mahua Khabar (1080p) (cdn.ottlive.co.in)
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -8486,15 +8817,6 @@ http://m.live.net.sa:1935/live/quran/gmswf.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 http://m.live.net.sa:1935/live/quran/quran.m3u8
 
-#EXTINF:-1 group-title="سوید تست",Quran Program Oman   إذاعة-القرآن-الكريم (partwota.cdn.mgmlcdn.com)
-#EXTVLCOPT:network-caching=2000
-#EXTVLCOPT:http-reconnect=true
-#EXTVLCOPT:http-continuous=true
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
-https://partwota.cdn.mgmlcdn.com/quranrdoorg/quranrdo.stream_aac/chunklist.m3u8
-
 #EXTINF:-1 group-title="سوید تست",Iqraa Quran (1080p) (playlist.fasttvcdn.com)
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -8549,47 +8871,383 @@ http://streaming.zaytonatube.com:8080/holyquran/holyquran/video.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://vodzong.mjunoon.tv:8087/streamtest/SaudiQuran-142/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Arena Premium 1 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArenaPremium1HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Arena Premium 2 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArenaPremium2HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Arena Premium 3 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArenaPremium3HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Arena Sport 1 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArenaSport1HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Arena Sport 2 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArenaSport2HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Arena Sport 3 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArenaSport3HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Arena Sport 4 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArenaSport4HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Arena Sport 5 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArenaSport5HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Arena Sport 6 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArenaSport6HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Arena Sport 7 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArenaSport7HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Arena Sport 8 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArenaSport8HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Arena Sport 9 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArenaSport9HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Arena Sport 10 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArenaSport10HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Super Sport 1 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/Supersport1/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Super Sport 2 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/Supersport2/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Super Sport 3 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/Supersport3/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Super Sport 4 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/Supersport4/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Super Sport 5 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/Supersport5/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Super Sport 6 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/Supersport6/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Super Sport 7 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/Supersport7/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Super Sport 2 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193/Supersport2/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Super Sport 3 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193/Supersport3/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Super Sport 4 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193/Supersport4/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Super Sport 5 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193/Supersport5/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Super Sport 6 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193/Supersport6/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Tring Sport 1 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/TringSport1HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Tring Sport 2 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/TringSport2HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",KSport 1 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/KSport1/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",KSport 2 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/KSport2/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",KSport 3 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/KSport3/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",KSport 4 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/KSport4/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Art Sport 1 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArtSport1HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Art Sport 2 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArtSport2/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Art Sport 3 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArtSport3/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Art Sport 4 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArtSport4/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Art Sport 5 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArtSport5/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Art Sport 6 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/ArtSport6/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Eurosport 1 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/Eurosport1HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",Eurosport 2 HD (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/Eurosport2HD/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",ORF 2 (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193/ORF2/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",HRT International (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193/HRTint/playlist.m3u8
 
+#EXTINF:-1 group-title="سوید تست",RK TV (adult) (Arena server)
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+http://79.127.207.193:80/RealityKings/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/4u.png" group-title="ایران",4U TV
 #EXTVLCOPT:network-caching=2000
@@ -8618,6 +9276,14 @@ https://hlspackager.akamaized.net/live/DB/ALTERNATIVE_SHORAI_TV/HLS/ALTERNATIVE_
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://hls.avang.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/ayenehtv.png" group-title="ایران",Ayeneh TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://spf-ayeneh.cfallinone.workers.dev/?url=https://2nbyjjx7y53k-hls-live.5centscdn.com/cls040318/b0d2763968fd0bdd2dc0d44ba2abf9ce.sdp/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/cinex.png" group-title="ایران",Cinex
 #EXTVLCOPT:network-caching=2000
@@ -8682,7 +9348,23 @@ https://gatvhls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://streamer1.connectto.com/HIGHVISION_WEB_1205/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/icc.png" group-title="ایران",ICC TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://icchls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/iranearyaee.jpg" group-title="ایران",Iran Aryaee
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://iranaryai.pahlavi.shop/iranearyaeesd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/iranindependent.jpg" group-title="ایران",Iran Independent TV
 #EXTVLCOPT:network-caching=2000
@@ -8837,6 +9519,14 @@ https://euhls.persiana.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://turkhls.persiana.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/porchooneh.jpg" group-title="ایران",Porchooneh TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://oldkors-k0y7s.cfallinone.workers.dev/?url=http://porchooneh.com/hls/live1/stream1.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/projectleon.jpg" group-title="ایران",Project Leon
 #EXTVLCOPT:network-caching=2000
@@ -8883,6 +9573,14 @@ https://hls.rahenejat.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://hls.ravitv.com/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/royaltv.png" group-title="ایران",Royal TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://arvhls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/tmtelevision.png" group-title="ایران",TM TV
 #EXTVLCOPT:network-caching=2000
@@ -8965,6 +9663,14 @@ https://araxhls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://cafefhls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/cafetrade.png" group-title="ایران",Cafe Trade TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://cafetradehls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/classictv.png" group-title="ایران",Classic TV
 #EXTVLCOPT:network-caching=2000
@@ -9011,6 +9717,14 @@ https://ic3hls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://itnhls.wns.live/hls/stream.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/iranjewishtv.jpg" group-title="ایران",Iran Jewish TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://corsply-v0s4.cfcross.workers.dev/?url=http://iran620.com:1935/live/IranJewishTv/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/israelparstv3.jpg" group-title="ایران",Israel Pars TV
 #EXTVLCOPT:network-caching=2000
@@ -9048,6 +9762,14 @@ https://metafilmhls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://iptv.mihantv.com/mihantv/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/mohabattv.jpg" group-title="ایران",Mohabat TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://5ad386ff92705.streamlock.net/live_transcodermh/ngrp:mohabat.stream_all/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/oxirtv.png" group-title="ایران",Oxir TV
 #EXTVLCOPT:network-caching=2000
@@ -9238,6 +9960,14 @@ https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_16.png" group-title="💎 جم تی‌وی",GEM TV
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520TV2%2Fplaylist.m3u8
 
 #EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_22.png" group-title="💎 جم تی‌وی",GEM Mifa Music
 #EXTVLCOPT:network-caching=2000
@@ -9248,21 +9978,149 @@ https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://livestream.5centscdn.com/parstvtvweb1/e8ac8f595b3003ea3d22178c05c67593.sdp/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/gemclassic.png" group-title="💎 جم تی‌وی",GEM Classic
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520CLASSIC2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_30.png" group-title="💎 جم تی‌وی",GEM Rubix
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520Rubix2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_28.png" group-title="💎 جم تی‌وی",GEM River
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520Gem%2520River2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_13.png" group-title="💎 جم تی‌وی",GEM Comedy
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520Comedy2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_26.png" group-title="💎 جم تی‌وی",GEM Onyx
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520Gem%2520Onyx2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_21.png" group-title="💎 جم تی‌وی",GEM Life
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520Life2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_15.png" group-title="💎 جم تی‌وی",GEM Film
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520Film2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_6.png" group-title="💎 جم تی‌وی",GEM Bollywood
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520Bollywood2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_19.png" group-title="💎 جم تی‌وی",GEM Kids
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520Kids2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_18.png" group-title="💎 جم تی‌وی",GEM Junior
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520Junior2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_5.png" group-title="💎 جم تی‌وی",GEM Fit
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520FIT2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_27.png" group-title="💎 جم تی‌وی",GEM Pixel
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520Pixel2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_9.png" group-title="💎 جم تی‌وی",GEM Food
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520FOOD2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/gementertainment.png" group-title="💎 جم تی‌وی",GEM Entertainment
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520Entertainment_%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_14.png" group-title="💎 جم تی‌وی",GEM Documentary
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FIR%2520-%2520GEM%2520Documentary%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="https://gemgroup.tv/assets/images/channels/icon_25.png" group-title="💎 جم تی‌وی",GEM Nature
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FGem-Nature%2Fplaylist.m3u8
 
 #EXTINF:-1 tvg-logo="https://lb-cdn.sepehrtv.ir/img/channel/logo/tv3-min.png" group-title="📡 تلوبیون",شبکه سه (HD)
 #EXTVLCOPT:network-caching=2000
@@ -9345,13 +10203,77 @@ https://cp11.adabmedia.com/hls2/tv3test.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://cp11.adabmedia.com/hls2/tv3.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/t2tv.jpg" group-title="ایران",T2 Movies
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://spf-onetv-9i4j.mycfwrkr.workers.dev/?url=https://ca-rt.onetv.app/T2Movies/index-0.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/t2tv.jpg" group-title="ایران",T2 America
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://spf-onetv-9i4j.mycfwrkr.workers.dev/?url=https://ca-rt.onetv.app/T2America/index-0.m3u8
 
+#EXTINF:-1 tvg-logo="https://www.parsatv.com/index_files/channels/t2tv.jpg" group-title="ایران",T2 International
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://spf-onetv-9i4j.mycfwrkr.workers.dev/?url=https://ca-rt.onetv.app/T2International/index-0.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="ایران",Ekran Movies
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://spf-onetv-9i4j.mycfwrkr.workers.dev/?url=https://ca-rt.onetv.app/EkranMovies/index-0.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="⚽ ورزشی",Persiana Sports 1
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FPersiana%2520Sports%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="⚽ ورزشی",Persiana Sports 2
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FPersiana%2520Sports2%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="⚽ ورزشی",Persiana Sports 3
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FPersiana%2520Sports3%2Fplaylist.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="⚽ ورزشی",Persiana Sports 4
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://persiran.online/codes/spf-aparat.php?url=https%3A%2F%2Fgg.hls2.xyz%2Flive%2FPersiana%2520Sports4%2Fplaylist.m3u8
 
 #EXTINF:-1 tvg-id="IRIB1.ir" tvg-name="شبکه یک" tvg-logo="https://cdn.farsifilix-images.legamart.com/uploads/3009368f-2b92-4450-9eca-6cd7a41353e6.png" group-title="📡 تلوبیون ابوریحان",شبکه یک
 #EXTVLCOPT:network-caching=2000
@@ -9389,6 +10311,14 @@ https://live-aburayhan1105.telewebion.ir/ek/tv3/live/1080p/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live-aburayhan1104.telewebion.ir/ek/tv4/live/576p/index.m3u8
 
+#EXTINF:-1 tvg-id="IRIBTehran.ir" tvg-name="شبکه تهران" tvg-logo="https://cdn.farsifilix-images.legamart.com/uploads/dec3a52a-1940-409e-a63a-43595ca126b6.png" group-title="📡 تلوبیون ابوریحان",شبکه تهران
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1104.telewebion.ir/ek/tehran/live/576p/index.m3u8
 
 #EXTINF:-1 tvg-id="IRINN.ir" tvg-name="شبکه خبر" tvg-logo="https://cdn.farsifilix-images.legamart.com/uploads/c47c3e39-15cb-41f1-b5da-610a45251fed.png" group-title="📡 تلوبیون ابوریحان",شبکه خبر
 #EXTVLCOPT:network-caching=2000
@@ -9426,6 +10356,14 @@ https://live-aburayhan1113.telewebion.ir/ek/ifilm/live/1080p/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live-aburayhan1107.telewebion.ir/ek/varzesh/live/1080p/index.m3u8
 
+#EXTINF:-1 tvg-id="Faratar.ir" tvg-name="فراتر" tvg-logo="https://cdn.farsifilix-images.legamart.com/channels/73ad1be0-306b-4f95-9bbc-d86abdf747d8.png" group-title="📡 تلوبیون ابوریحان",فراتر
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1109.telewebion.ir/ek/faratar/live/1080p/index.m3u8
 
 #EXTINF:-1 tvg-id="Hdtest.ir" tvg-name="تماشا" tvg-logo="" group-title="📡 تلوبیون ابوریحان",تماشا
 #EXTVLCOPT:network-caching=2000
@@ -9526,7 +10464,23 @@ https://live-aburayhan1113.telewebion.ir/ek/irinn2/live/1080p/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live-aburayhan1113.telewebion.ir/ek/azarbayjangharbi/live/576p/index.m3u8
 
+#EXTINF:-1 tvg-id="Sahand.ir" tvg-name="سهند" tvg-logo="" group-title="📡 تلوبیون ابوریحان",سهند
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1113.telewebion.ir/ek/sahand/live/1080p/index.m3u8
 
+#EXTINF:-1 tvg-id="Alborz.ir" tvg-name="البرز" tvg-logo="" group-title="📡 تلوبیون ابوریحان",البرز
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1113.telewebion.ir/ek/alborz/live/1080p/index.m3u8
 
 #EXTINF:-1 tvg-id="Esfahan.ir" tvg-name="اصفهان" tvg-logo="" group-title="📡 تلوبیون ابوریحان",اصفهان
 #EXTVLCOPT:network-caching=2000
@@ -9573,6 +10527,14 @@ https://live-aburayhan1113.telewebion.ir/ek/bushehr/live/576p/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live-aburayhan1113.telewebion.ir/ek/jahanbin/live/576p/index.m3u8
 
+#EXTINF:-1 tvg-id="Abadan.ir" tvg-name="آبادان" tvg-logo="" group-title="📡 تلوبیون ابوریحان",آبادان
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1113.telewebion.ir/ek/abadan/live/1080p/index.m3u8
 
 #EXTINF:-1 tvg-id="Khorasanrazavi.ir" tvg-name="خراسان رضوی" tvg-logo="" group-title="📡 تلوبیون ابوریحان",خراسان رضوی
 #EXTVLCOPT:network-caching=2000
@@ -9628,6 +10590,14 @@ https://live-aburayhan1113.telewebion.ir/ek/eshragh/live/1080p/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live-aburayhan1113.telewebion.ir/ek/semnan/live/576p/index.m3u8
 
+#EXTINF:-1 tvg-id="Hamoon.ir" tvg-name="هامون" tvg-logo="" group-title="📡 تلوبیون ابوریحان",هامون
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1113.telewebion.ir/ek/hamoon/live/1080p/index.m3u8
 
 #EXTINF:-1 tvg-id="Fars.ir" tvg-name="فارس" tvg-logo="" group-title="📡 تلوبیون ابوریحان",فارس
 #EXTVLCOPT:network-caching=2000
@@ -9638,7 +10608,23 @@ https://live-aburayhan1113.telewebion.ir/ek/semnan/live/576p/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live-aburayhan1113.telewebion.ir/ek/fars/live/1080p/index.m3u8
 
+#EXTINF:-1 tvg-id="Qazvin.ir" tvg-name="قزوین" tvg-logo="" group-title="📡 تلوبیون ابوریحان",قزوین
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1113.telewebion.ir/ek/qazvin/live/1080p/index.m3u8
 
+#EXTINF:-1 tvg-id="Noor.ir" tvg-name="نور" tvg-logo="" group-title="📡 تلوبیون ابوریحان",نور
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1113.telewebion.ir/ek/noor/live/1080p/index.m3u8
 
 #EXTINF:-1 tvg-id="Aflak.ir" tvg-name="لرستان" tvg-logo="" group-title="📡 تلوبیون ابوریحان",لرستان
 #EXTVLCOPT:network-caching=2000
@@ -9649,6 +10635,14 @@ https://live-aburayhan1113.telewebion.ir/ek/fars/live/1080p/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live-aburayhan1113.telewebion.ir/ek/aflak/live/576p/index.m3u8
 
+#EXTINF:-1 tvg-id="Kerman.ir" tvg-name="کرمان" tvg-logo="" group-title="📡 تلوبیون ابوریحان",کرمان
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1113.telewebion.ir/ek/kerman/live/1080p/index.m3u8
 
 #EXTINF:-1 tvg-id="Zagros.ir" tvg-name="زاگرس" tvg-logo="" group-title="📡 تلوبیون ابوریحان",زاگرس
 #EXTVLCOPT:network-caching=2000
@@ -9695,6 +10689,14 @@ https://live-aburayhan1113.telewebion.ir/ek/sabz/live/576p/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live-aburayhan1113.telewebion.ir/ek/baran/live/1080p/index.m3u8
 
+#EXTINF:-1 tvg-id="Kordestan.ir" tvg-name="کردستان" tvg-logo="" group-title="📡 تلوبیون ابوریحان",کردستان
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1113.telewebion.ir/ek/kordestan/live/1080p/index.m3u8
 
 #EXTINF:-1 tvg-id="Taban.ir" tvg-name="یزد" tvg-logo="" group-title="📡 تلوبیون ابوریحان",یزد
 #EXTVLCOPT:network-caching=2000
@@ -9723,8 +10725,32 @@ https://live-aburayhan1113.telewebion.ir/ek/tabarestan/live/576p/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live-aburayhan1113.telewebion.ir/ek/aftab/live/576p/index.m3u8
 
+#EXTINF:-1 tvg-id="Mahabad.ir" tvg-name="مهاباد" tvg-logo="" group-title="📡 تلوبیون ابوریحان",مهاباد
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1113.telewebion.ir/ek/mahabad/live/1080p/index.m3u8
 
+#EXTINF:-1 tvg-id="Sina.ir" tvg-name="همدان" tvg-logo="" group-title="📡 تلوبیون ابوریحان",همدان
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1113.telewebion.ir/ek/sina/live/1080p/index.m3u8
 
+#EXTINF:-1 tvg-id="Khavaran.ir" tvg-name="خاوران" tvg-logo="" group-title="📡 تلوبیون ابوریحان",خاوران
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1113.telewebion.ir/ek/khavaran/live/1080p/index.m3u8
 
 #EXTINF:-1 tvg-id="Tv1plus.ir" tvg-name="مثبت یک" tvg-logo="" group-title="📡 تلوبیون ابوریحان",مثبت یک
 #EXTVLCOPT:network-caching=2000
@@ -9753,6 +10779,14 @@ https://live-aburayhan1113.telewebion.ir/ek/labbayk/live/720p/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live-aburayhan1113.telewebion.ir/ek/razavi/live/720p/index.m3u8
 
+#EXTINF:-1 tvg-id="Velayat.ir" tvg-name="ولایت" tvg-logo="" group-title="📡 تلوبیون ابوریحان",ولایت
+#EXTVLCOPT:network-caching=2000
+#EXTVLCOPT:http-reconnect=true
+#EXTVLCOPT:http-continuous=true
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=hls
+#KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
+https://live-aburayhan1113.telewebion.ir/ek/velayat/live/720p/index.m3u8
 
 #EXTINF:-1 tvg-id="Karoon.ir" tvg-name="کارون" tvg-logo="" group-title="📡 تلوبیون ابوریحان",کارون
 #EXTVLCOPT:network-caching=2000
@@ -9907,8 +10941,6 @@ https://live4.presstv.ir/live/smil:presstvfr.smil/playlist.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://voa-ingest.akamaized.net/hls/live/2033876/tvmc07/playlist.m3u8
 
-
-
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/7oGGgfD.png" tvg-id="KanalJadid.uk@SD",Kanal Jadid
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -9935,8 +10967,6 @@ https://parshls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://hls.247box.live/hls/stream.m3u8
-
-
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/MGMhUDx.png" tvg-id="OXIRTV.ir@SD",OXIR TV
 #EXTVLCOPT:network-caching=2000
@@ -10037,7 +11067,6 @@ https://live.presstv.co.uk/hls/ifilmen_4_482/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://live.presstv.co.uk/hls/ifilmfa.m3u8
 
-
 #EXTINF:-1 group-title="ایران" tvg-logo="https://cdn.jsdelivr.net/gh/Samhouston010/persian-tv@master/logos/afrafilm.jpg" tvg-id="AfraFilm.ir@SD",Afra Film
 #EXTVLCOPT:network-caching=2000
 #EXTVLCOPT:http-reconnect=true
@@ -10109,7 +11138,6 @@ https://slonehls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://sltwohls.wns.live/hls/stream.m3u8
-
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/LctanF8.png" tvg-id="AFNTV.ir@SD",AFN TV (720p)
 #EXTVLCOPT:network-caching=2000
@@ -10281,7 +11309,6 @@ https://mohabathls.wns.live/hls/stream.m3u8
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 #KODIPROP:inputstream.adaptive.stream_selection_type=adaptive
 https://sat7phls.wns.live/hls/stream.m3u8
-
 
 #EXTINF:-1 group-title="ایران" tvg-logo="https://i.imgur.com/D6KBLB8.png" tvg-id="KomalaTV.se@SD",Komala TV
 #EXTVLCOPT:network-caching=2000
